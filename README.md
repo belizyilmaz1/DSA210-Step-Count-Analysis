@@ -1,9 +1,11 @@
-# DSA210-Step-Count-Analysis
-A statistical analysis of my daily step counts across different lifestyle contexts, including exam periods, regular academic weeks, holidays, and time spent at home.
+# In Both Ears 
+
+A personal data science project exploring the relationship between headphone audio exposure and walking speed using six years of Apple Health data.
+
 ### Do I walk faster when headphone audio is playing?
 
 **Beliz Yılmaz · Sabancı University · DSA 210**  
-[Read the eight-slide story](Final_Presentation.pdf) · [Daily pairs](walking.csv)
+[View the final presentation](Final_Presentation.pdf) · [Daily pairs](walking.csv)
 
 ## Explore the notebooks
 
